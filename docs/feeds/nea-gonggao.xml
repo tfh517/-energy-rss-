@@ -5,11 +5,19 @@
     <link>https://www.nea.gov.cn/policy/gg.htm</link>
     <description>国家能源局「公告」栏目, 含新能源建档立卡、数据发布等。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 27 Nov 2026 18:43:34 +0800</lastBuildDate>
-    <pubDate>Fri, 27 Nov 2026 18:43:34 +0800</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:45:06 +0800</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 09:45:06 +0800</pubDate>
     <generator>energy-rss</generator>
     <ttl>60</ttl>
     <atom:link href="https://tfh517.github.io/-energy-rss-/feeds/nea-gonggao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>国家能源局综合司关于向社会公开征求《售电公司信用评价标准（征求意见稿）》意见的公告</title>
+      <link>https://www.nea.gov.cn/20261208/d1338a8c8e5948c1925e409c7229456f/c.html</link>
+      <guid isPermaLink="false">https://www.nea.gov.cn/20261208/d1338a8c8e5948c1925e409c7229456f/c.html</guid>
+      <pubDate>Tue, 08 Dec 2026 09:45:06 +0800</pubDate>
+      <dc:creator>韩建平</dc:creator>
+      <description><![CDATA[国家能源局综合司关于向社会公开征求《售电公司信用评价标准（征求意见稿）》意见的公告根据《国务院办公厅关于完善全国统一电力市场体系的实施意见》《国务院办公厅印发〈关于建立企业信用状况综合评价体系的实施方案〉的通知》等文件精神，结合电力市场实际，国家能源局组织起草了《售电公司信用评价标准（征求意见稿）》，现向社会公开征求意见。]]></description>
+    </item>
     <item>
       <title>国家能源局公告 2026年第6号</title>
       <link>http://www.nea.gov.cn/20261127/4b0e2def81bd4768a04d7f52203aada4/c.html</link>
@@ -446,14 +454,6 @@
       <guid isPermaLink="false">http://www.nea.gov.cn/20250730/b53696c777cc472cab6dee2e8263973a/c.html</guid>
       <pubDate>Wed, 30 Jul 2025 11:09:57 +0800</pubDate>
       <description><![CDATA[关于2025年6月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告]]></description>
-    </item>
-    <item>
-      <title>2024年度中国电力市场发展报告</title>
-      <link>https://www.nea.gov.cn/20250717/54ae0fdb11f04b39a5b670999c04ef81/c.html</link>
-      <guid isPermaLink="false">https://www.nea.gov.cn/20250717/54ae0fdb11f04b39a5b670999c04ef81/c.html</guid>
-      <pubDate>Thu, 17 Jul 2025 15:26:25 +0800</pubDate>
-      <dc:creator>韩建平</dc:creator>
-      <description><![CDATA[2024年度中国电力市场发展报告。]]></description>
     </item>
   </channel>
 </rss>
