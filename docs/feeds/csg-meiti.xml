@@ -5,11 +5,35 @@
     <link>https://www.csg.cn/xwzx/</link>
     <description>人民日报、央视、新华社等媒体对南方电网的报道汇总。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0800</lastBuildDate>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
     <generator>energy-rss</generator>
     <ttl>60</ttl>
     <atom:link href="https://tfh517.github.io/-energy-rss-/feeds/csg-meiti.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>央视新闻：共建“一带一路”国家能源合作成果丰硕</title>
+      <link>https://content-static.cctvnews.cctv.com/snow-book/video.html?item_id=9315803906146834448&amp;t=1797247804309&amp;toc_style_id=video_default&amp;share_to=wechat&amp;track_id=e6dabaee-f733-49b8-8bf1-e152b3d3e3bf</link>
+      <guid isPermaLink="false">https://content-static.cctvnews.cctv.com/snow-book/video.html?item_id=9315803906146834448&amp;t=1797247804309&amp;toc_style_id=video_default&amp;share_to=wechat&amp;track_id=e6dabaee-f733-49b8-8bf1-e152b3d3e3bf</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator>南方电网</dc:creator>
+      <description><![CDATA[央视新闻：共建“一带一路”国家能源合作成果丰硕]]></description>
+    </item>
+    <item>
+      <title>人民日报：南方电网下属25对单位结对共建海南电网</title>
+      <link>https://www.peopleapp.com/column/30053772601-500007831142</link>
+      <guid isPermaLink="false">https://www.peopleapp.com/column/30053772601-500007831142</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator>南方电网</dc:creator>
+      <description><![CDATA[人民日报：南方电网下属25对单位结对共建海南电网]]></description>
+    </item>
+    <item>
+      <title>人民日报：让电力找得到、送得出、用得好</title>
+      <link>https://www.peopleapp.com/column/30053763913-500007829365</link>
+      <guid isPermaLink="false">https://www.peopleapp.com/column/30053763913-500007829365</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator>南方电网</dc:creator>
+      <description><![CDATA[人民日报：让电力找得到、送得出、用得好]]></description>
+    </item>
     <item>
       <title>人民日报：加快打造世界级一流“电力湾区” 更好服务粤港澳大湾区建设</title>
       <link>https://www.peopleapp.com/column/30053637090-500007803118</link>
@@ -145,30 +169,6 @@
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
       <dc:creator>南方电网</dc:creator>
       <description><![CDATA[中国电力报：国家电网、南方电网持续优化用电营商环境]]></description>
-    </item>
-    <item>
-      <title>中国电力报：深圳，更来电！“灯火里的中国欣欣向荣”·走进现代化用电营商环境一流城市</title>
-      <link>https://mp.weixin.qq.com/s/HLBze3KOMf9vELer7uy-WQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/HLBze3KOMf9vELer7uy-WQ</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
-      <dc:creator>南方电网</dc:creator>
-      <description><![CDATA[中国电力报：深圳，更来电！“灯火里的中国欣欣向荣”·走进现代化用电营商环境一流城市]]></description>
-    </item>
-    <item>
-      <title>新华社：财经聚焦｜从前三季度用电量看经济发展新动能</title>
-      <link>https://h.xinhuaxmt.com/vh512/share/13346668?docid=13346668&amp;newstype=1001&amp;d=13528a2&amp;time=1793025275844</link>
-      <guid isPermaLink="false">https://h.xinhuaxmt.com/vh512/share/13346668?docid=13346668&amp;newstype=1001&amp;d=13528a2&amp;time=1793025275844</guid>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0800</pubDate>
-      <dc:creator>南方电网</dc:creator>
-      <description><![CDATA[新华社：财经聚焦｜从前三季度用电量看经济发展新动能]]></description>
-    </item>
-    <item>
-      <title>人民日报：新央企如何加快释放数据要素价值（经济新方位）</title>
-      <link>https://www.peopleapp.com/column/30053419664-500007756761</link>
-      <guid isPermaLink="false">https://www.peopleapp.com/column/30053419664-500007756761</guid>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0800</pubDate>
-      <dc:creator>南方电网</dc:creator>
-      <description><![CDATA[人民日报：新央企如何加快释放数据要素价值（经济新方位）]]></description>
     </item>
   </channel>
 </rss>
