@@ -5,11 +5,19 @@
     <link>https://www.nea.gov.cn/policy/gg.htm</link>
     <description>国家能源局「公告」栏目, 含新能源建档立卡、数据发布等。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0800</lastBuildDate>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:33:55 +0800</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 15:33:55 +0800</pubDate>
     <generator>energy-rss</generator>
     <ttl>60</ttl>
     <atom:link href="https://tfh517.github.io/-energy-rss-/feeds/nea-gonggao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>关于披露中国能源传媒集团有限公司2025年度工资总额信息的通知</title>
+      <link>https://www.nea.gov.cn/20261215/3f94fbe757f54a2f8bc02b6573568d42/c.html</link>
+      <guid isPermaLink="false">https://www.nea.gov.cn/20261215/3f94fbe757f54a2f8bc02b6573568d42/c.html</guid>
+      <pubDate>Tue, 15 Dec 2026 15:33:55 +0800</pubDate>
+      <dc:creator>陈梦谣</dc:creator>
+      <description><![CDATA["关于披露中国能源传媒集团有限公司2025年度工资总额信息的通知根据《人力资源社会保障部办公厅关于做好2025年中央企业工资分配情况备案和信息披露工作的通知》（人社厅函〔2026〕87号）精神，现对中国能源传媒集团有限公司2025年度工资总额信息进行披露。"]]></description>
+    </item>
     <item>
       <title>国家能源局综合司关于向社会公开征求《分布式电源接入电网运行控制规范》等128项行业标准废止意见的公告</title>
       <link>https://www.nea.gov.cn/20261211/f81022857be1425281f4e49bfb286d86/c.html</link>
@@ -448,14 +456,6 @@
       <guid isPermaLink="false">http://www.nea.gov.cn/20250903/00f521e2481f461ab98ae7616df62f67/c.html</guid>
       <pubDate>Wed, 03 Sep 2025 10:27:47 +0800</pubDate>
       <description><![CDATA[关于2025年7月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告]]></description>
-    </item>
-    <item>
-      <title>中国天然气发展报告（2025）</title>
-      <link>https://www.nea.gov.cn/20250829/a4e2deb9b6444df1a191b9d60c111ffd/c.html</link>
-      <guid isPermaLink="false">https://www.nea.gov.cn/20250829/a4e2deb9b6444df1a191b9d60c111ffd/c.html</guid>
-      <pubDate>Fri, 29 Aug 2025 14:56:12 +0800</pubDate>
-      <dc:creator>杨涵</dc:creator>
-      <description><![CDATA[中国天然气发展报告（2025）点击下载：《中国天然气发展报告（2025）》解读：一图读懂《中国天然气发展报告2025》。]]></description>
     </item>
   </channel>
 </rss>
