@@ -5,11 +5,19 @@
     <link>https://www.nea.gov.cn/policy/gg.htm</link>
     <description>国家能源局「公告」栏目, 含新能源建档立卡、数据发布等。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:33:55 +0800</lastBuildDate>
-    <pubDate>Tue, 15 Dec 2026 15:33:55 +0800</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:43:55 +0800</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 16:43:55 +0800</pubDate>
     <generator>energy-rss</generator>
     <ttl>60</ttl>
     <atom:link href="https://tfh517.github.io/-energy-rss-/feeds/nea-gonggao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>关于2026年11月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告</title>
+      <link>https://www.nea.gov.cn/20261218/070027510f344c9da1f777bd359e444a/c.html</link>
+      <guid isPermaLink="false">https://www.nea.gov.cn/20261218/070027510f344c9da1f777bd359e444a/c.html</guid>
+      <pubDate>Fri, 18 Dec 2026 16:43:55 +0800</pubDate>
+      <dc:creator>李晏</dc:creator>
+      <description><![CDATA[2026年11月，全国新增建档立卡新能源发电（不含户用光伏）项目共2125个，其中风电项目19个，光伏发电项目2104个（集中式光伏发电项目31个，工商业分布式光伏发电项目2073个），生物质发电项目2个。]]></description>
+    </item>
     <item>
       <title>关于披露中国能源传媒集团有限公司2025年度工资总额信息的通知</title>
       <link>https://www.nea.gov.cn/20261215/3f94fbe757f54a2f8bc02b6573568d42/c.html</link>
@@ -449,13 +457,6 @@
       <guid isPermaLink="false">http://www.nea.gov.cn/20250908/20e47a93222a4f4ca5c824a792ae1a65/c.html</guid>
       <pubDate>Mon, 08 Sep 2025 15:58:36 +0800</pubDate>
       <description><![CDATA[国家能源局关于防范违规代办电力业务资质许可的通告]]></description>
-    </item>
-    <item>
-      <title>关于2025年7月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告</title>
-      <link>http://www.nea.gov.cn/20250903/00f521e2481f461ab98ae7616df62f67/c.html</link>
-      <guid isPermaLink="false">http://www.nea.gov.cn/20250903/00f521e2481f461ab98ae7616df62f67/c.html</guid>
-      <pubDate>Wed, 03 Sep 2025 10:27:47 +0800</pubDate>
-      <description><![CDATA[关于2025年7月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告]]></description>
     </item>
   </channel>
 </rss>
