@@ -5,11 +5,27 @@
     <link>https://www.nea.gov.cn/policy/gg.htm</link>
     <description>国家能源局「公告」栏目, 含新能源建档立卡、数据发布等。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:43:55 +0800</lastBuildDate>
-    <pubDate>Fri, 18 Dec 2026 16:43:55 +0800</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:22:27 +0800</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 15:22:27 +0800</pubDate>
     <generator>energy-rss</generator>
     <ttl>60</ttl>
     <atom:link href="https://tfh517.github.io/-energy-rss-/feeds/nea-gonggao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>国家能源局综合司关于征集核电零碳电力证书标识设计方案的公告</title>
+      <link>https://www.nea.gov.cn/20261221/291dced6a505428c87d537c27aed85fa/c.html</link>
+      <guid isPermaLink="false">https://www.nea.gov.cn/20261221/291dced6a505428c87d537c27aed85fa/c.html</guid>
+      <pubDate>Mon, 21 Dec 2026 15:22:27 +0800</pubDate>
+      <dc:creator>李晏</dc:creator>
+      <description><![CDATA[按程序公开发布核电零碳电力证书正式标识方案。]]></description>
+    </item>
+    <item>
+      <title>国家能源局关于电力市场典型违规案件的通报</title>
+      <link>https://www.nea.gov.cn/20261221/9d8d5a6c1f8b44f0869e19ae0ebea989/c.html</link>
+      <guid isPermaLink="false">https://www.nea.gov.cn/20261221/9d8d5a6c1f8b44f0869e19ae0ebea989/c.html</guid>
+      <pubDate>Mon, 21 Dec 2026 14:37:38 +0800</pubDate>
+      <dc:creator>李晏</dc:creator>
+      <description><![CDATA[该行为违反了《电力市场运行基本规则》第十六条“经营主体之间不得实行串通报价、哄抬价格以及扰乱市场秩序等行为”的规定。]]></description>
+    </item>
     <item>
       <title>关于2026年11月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告</title>
       <link>https://www.nea.gov.cn/20261218/070027510f344c9da1f777bd359e444a/c.html</link>
@@ -442,20 +458,6 @@
       <guid isPermaLink="false">http://www.nea.gov.cn/20250910/bbf00ab2ee4e4a4a9b07c11f460f7565/c.html</guid>
       <pubDate>Wed, 10 Sep 2025 17:47:50 +0800</pubDate>
       <description><![CDATA[中共国家能源局贵州监管办党组关于国家能源局党组第二轮巡视整改进展情况的通报]]></description>
-    </item>
-    <item>
-      <title>国家能源局关于防范违规代办电力业务资质许可的通告</title>
-      <link>http://www.nea.gov.cn/20250908/20e47a93222a4f4ca5c824a792ae1a65/c.html</link>
-      <guid isPermaLink="false">http://www.nea.gov.cn/20250908/20e47a93222a4f4ca5c824a792ae1a65/c.html</guid>
-      <pubDate>Mon, 08 Sep 2025 15:58:36 +0800</pubDate>
-      <description><![CDATA[国家能源局关于防范违规代办电力业务资质许可的通告]]></description>
-    </item>
-    <item>
-      <title>关于2025年7月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告</title>
-      <link>http://www.nea.gov.cn/20250903/00f521e2481f461ab98ae7616df62f67/c.html</link>
-      <guid isPermaLink="false">http://www.nea.gov.cn/20250903/00f521e2481f461ab98ae7616df62f67/c.html</guid>
-      <pubDate>Wed, 03 Sep 2025 10:27:47 +0800</pubDate>
-      <description><![CDATA[关于2025年7月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告]]></description>
     </item>
   </channel>
 </rss>
