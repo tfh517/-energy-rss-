@@ -5,11 +5,27 @@
     <link>https://www.csg.cn/xwzx/</link>
     <description>人民日报、央视、新华社等媒体对南方电网的报道汇总。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0800</lastBuildDate>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
     <generator>energy-rss</generator>
     <ttl>60</ttl>
     <atom:link href="https://tfh517.github.io/-energy-rss-/feeds/csg-meiti.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>央视：超3000亿元！新型储能场景，来了→</title>
+      <link>https://mp.weixin.qq.com/s/dmvzfgw3oqfLs-Vp0h3Cfg</link>
+      <guid isPermaLink="false">https://mp.weixin.qq.com/s/dmvzfgw3oqfLs-Vp0h3Cfg</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator>南方电网</dc:creator>
+      <description><![CDATA[央视：超3000亿元！新型储能场景，来了→]]></description>
+    </item>
+    <item>
+      <title>新华社：浪江抽蓄工程首批机组投产 国产变速机组同步启动调试</title>
+      <link>https://h.xinhuaxmt.com/vh512/share/13431751?docid=13431751&amp;newstype=1001&amp;d=1352966&amp;time=1797943456295</link>
+      <guid isPermaLink="false">https://h.xinhuaxmt.com/vh512/share/13431751?docid=13431751&amp;newstype=1001&amp;d=1352966&amp;time=1797943456295</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator>南方电网</dc:creator>
+      <description><![CDATA[新华社：浪江抽蓄工程首批机组投产 国产变速机组同步启动调试]]></description>
+    </item>
     <item>
       <title>参考消息网：汇聚澎湃电能 点亮自贸征程——海南电网保障海南自贸港电力供应纪实</title>
       <link>https://world.cankaoxiaoxi.com/pages/2026/12/17/7f3401916bb7436ea0aad359f77bc072.html?shareAppId=2b0cbbb1d563414393513f147f7e9799</link>
@@ -153,22 +169,6 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
       <dc:creator>南方电网</dc:creator>
       <description><![CDATA[新华社：贵州电网多措并举筑牢今冬明春防冰保供防线]]></description>
-    </item>
-    <item>
-      <title>央视：前10个月全社会用电量同比增长3.7% 算力用电高速增长 数字经济蓬勃发展</title>
-      <link>https://app.cctv.com/special/m/livevod/index.html?vtype=2&amp;guid=c37bc1837f004b2fb7df3c1a9a2c5c09&amp;vsetId=C10598</link>
-      <guid isPermaLink="false">https://app.cctv.com/special/m/livevod/index.html?vtype=2&amp;guid=c37bc1837f004b2fb7df3c1a9a2c5c09&amp;vsetId=C10598</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <dc:creator>南方电网</dc:creator>
-      <description><![CDATA[央视：前10个月全社会用电量同比增长3.7% 算力用电高速增长 数字经济蓬勃发展]]></description>
-    </item>
-    <item>
-      <title>央视：APEC会议实现全场景100%绿电供应</title>
-      <link>https://mp.weixin.qq.com/s/n_9iOfytxsBpBiR8uUst4Q</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/n_9iOfytxsBpBiR8uUst4Q</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
-      <dc:creator>南方电网</dc:creator>
-      <description><![CDATA[央视：APEC会议实现全场景100%绿电供应]]></description>
     </item>
   </channel>
 </rss>
