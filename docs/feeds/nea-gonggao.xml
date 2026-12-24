@@ -5,11 +5,19 @@
     <link>https://www.nea.gov.cn/policy/gg.htm</link>
     <description>国家能源局「公告」栏目, 含新能源建档立卡、数据发布等。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:22:27 +0800</lastBuildDate>
-    <pubDate>Mon, 21 Dec 2026 15:22:27 +0800</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
     <generator>energy-rss</generator>
     <ttl>60</ttl>
     <atom:link href="https://tfh517.github.io/-energy-rss-/feeds/nea-gonggao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>国家能源局综合司关于向社会公开征求2026年能源领域拟补充立项行业标准制修订计划意见的公告</title>
+      <link>https://www.nea.gov.cn/20261223/4a359c543f564d40b36953857144cc41/c.html</link>
+      <guid isPermaLink="false">https://www.nea.gov.cn/20261223/4a359c543f564d40b36953857144cc41/c.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator>于珊</dc:creator>
+      <description><![CDATA[为便于汇总，请将书面意见电子版发送至联系邮箱，并在邮件标题注明“XXX（单位或个人）关于2026年能源领域拟补充立项行业标准制修订计划的反馈意见”。]]></description>
+    </item>
     <item>
       <title>国家能源局综合司关于征集核电零碳电力证书标识设计方案的公告</title>
       <link>https://www.nea.gov.cn/20261221/291dced6a505428c87d537c27aed85fa/c.html</link>
@@ -25,14 +33,6 @@
       <pubDate>Mon, 21 Dec 2026 14:37:38 +0800</pubDate>
       <dc:creator>李晏</dc:creator>
       <description><![CDATA[该行为违反了《电力市场运行基本规则》第十六条“经营主体之间不得实行串通报价、哄抬价格以及扰乱市场秩序等行为”的规定。]]></description>
-    </item>
-    <item>
-      <title>国家能源局综合司关于向社会公开征求2026年能源领域拟补充立项行业标准制修订计划意见的公告</title>
-      <link>https://www.nea.gov.cn/20261223/4a359c543f564d40b36953857144cc41/c.html</link>
-      <guid isPermaLink="false">https://www.nea.gov.cn/20261223/4a359c543f564d40b36953857144cc41/c.html</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
-      <dc:creator>于珊</dc:creator>
-      <description><![CDATA[为便于汇总，请将书面意见电子版发送至联系邮箱，并在邮件标题注明“XXX（单位或个人）关于2026年能源领域拟补充立项行业标准制修订计划的反馈意见”。]]></description>
     </item>
     <item>
       <title>关于2026年11月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告</title>
