@@ -5,11 +5,18 @@
     <link>https://www.nea.gov.cn/policy/tz.htm</link>
     <description>国家能源局「通知」栏目, 含行业标准制修订计划等文件。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:15:52 +0800</lastBuildDate>
-    <pubDate>Mon, 21 Dec 2026 15:15:52 +0800</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:49:20 +0800</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 16:49:20 +0800</pubDate>
     <generator>energy-rss</generator>
     <ttl>60</ttl>
     <atom:link href="https://tfh517.github.io/-energy-rss-/feeds/nea-tongzhi.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>国家能源局关于印发《电力领域新业态并网技术经济规范（暂行）》的通知</title>
+      <link>http://www.nea.gov.cn/20261229/4c941f60ab1f4720beb66e31763ef719/c.html</link>
+      <guid isPermaLink="false">http://www.nea.gov.cn/20261229/4c941f60ab1f4720beb66e31763ef719/c.html</guid>
+      <pubDate>Tue, 29 Dec 2026 16:49:20 +0800</pubDate>
+      <description><![CDATA[国家能源局关于印发《电力领域新业态并网技术经济规范（暂行）》的通知]]></description>
+    </item>
     <item>
       <title>国家能源局关于修订印发《电力并网运行管理规定》的通知</title>
       <link>https://www.nea.gov.cn/20261221/c8932da61d244c9e81ce4a5cf870e260/c.html</link>
@@ -436,13 +443,6 @@
       <guid isPermaLink="false">http://www.nea.gov.cn/20251211/f1a5e29cb4404f4292e4fa095d7faa71/c.html</guid>
       <pubDate>Thu, 11 Dec 2025 16:01:48 +0800</pubDate>
       <description><![CDATA[国家能源局综合司关于公示电力建设工程质量监督专家库专家名单的通知]]></description>
-    </item>
-    <item>
-      <title>国家能源局关于七起电网公平开放违规问题的通报</title>
-      <link>http://www.nea.gov.cn/20251205/ae1b9be1f6644377a73a24a9da7a82b3/c.html</link>
-      <guid isPermaLink="false">http://www.nea.gov.cn/20251205/ae1b9be1f6644377a73a24a9da7a82b3/c.html</guid>
-      <pubDate>Fri, 05 Dec 2025 20:01:51 +0800</pubDate>
-      <description><![CDATA[国家能源局关于七起电网公平开放违规问题的通报]]></description>
     </item>
   </channel>
 </rss>

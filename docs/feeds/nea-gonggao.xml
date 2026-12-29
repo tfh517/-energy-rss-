@@ -5,11 +5,19 @@
     <link>https://www.nea.gov.cn/policy/gg.htm</link>
     <description>国家能源局「公告」栏目, 含新能源建档立卡、数据发布等。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 18:35:23 +0800</lastBuildDate>
-    <pubDate>Mon, 28 Dec 2026 18:35:23 +0800</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:04:10 +0800</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 17:04:10 +0800</pubDate>
     <generator>energy-rss</generator>
     <ttl>60</ttl>
     <atom:link href="https://tfh517.github.io/-energy-rss-/feeds/nea-gonggao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>国家能源局南方监管局、山西监管办公室、云南监管办公室、贵州监管办公室电力安全监管典型执法案例</title>
+      <link>https://www.nea.gov.cn/20261229/82d789579381484a81c404d117c52c89/c.html</link>
+      <guid isPermaLink="false">https://www.nea.gov.cn/20261229/82d789579381484a81c404d117c52c89/c.html</guid>
+      <pubDate>Tue, 29 Dec 2026 17:04:10 +0800</pubDate>
+      <dc:creator>韩建平</dc:creator>
+      <description><![CDATA[国家能源局南方监管局、山西监管办公室、云南监管办公室、贵州监管办公室电力安全监管典型执法案例国家能源局南方监管局、山西监管办公室、云南监管办公室、贵州监管办公室电力安全监管典型执法案例。]]></description>
+    </item>
     <item>
       <title>国家能源局公告 2026年第7号</title>
       <link>https://www.nea.gov.cn/20261228/2fcc9d55f7a44ef5a9c33a630c28787d/c.html</link>
@@ -453,13 +461,6 @@
       <guid isPermaLink="false">http://www.nea.gov.cn/20250910/eac0e87a958a4ee1a4ab38552bda77a4/c.html</guid>
       <pubDate>Wed, 10 Sep 2025 17:47:51 +0800</pubDate>
       <description><![CDATA[中共国家能源局山东监管办党组关于国家能源局党组第二轮巡视整改进展情况的通报]]></description>
-    </item>
-    <item>
-      <title>中共国家能源局大坝安全监察中心委员会关于国家能源局党组第二轮巡视整改进展情况的通报</title>
-      <link>http://www.nea.gov.cn/20250910/0e8b91ccbb4443f497e7d22c8af6c6df/c.html</link>
-      <guid isPermaLink="false">http://www.nea.gov.cn/20250910/0e8b91ccbb4443f497e7d22c8af6c6df/c.html</guid>
-      <pubDate>Wed, 10 Sep 2025 17:47:50 +0800</pubDate>
-      <description><![CDATA[中共国家能源局大坝安全监察中心委员会关于国家能源局党组第二轮巡视整改进展情况的通报]]></description>
     </item>
   </channel>
 </rss>
