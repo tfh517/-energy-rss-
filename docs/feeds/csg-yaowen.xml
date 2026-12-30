@@ -5,11 +5,19 @@
     <link>https://www.csg.cn/xwzx/</link>
     <description>南方电网官网「公司要闻」, 可替代公众号「南网50Hz」的官方口径内容。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0800</lastBuildDate>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
     <generator>energy-rss</generator>
     <ttl>60</ttl>
     <atom:link href="https://tfh517.github.io/-energy-rss-/feeds/csg-yaowen.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>公司党组传达学习贯彻习近平总书记近期重要讲话和重要指示精神</title>
+      <link>https://www.csg.cn/xwzx/2026/2026gsyw/202612/t20261230_359674.html</link>
+      <guid isPermaLink="false">https://www.csg.cn/xwzx/2026/2026gsyw/202612/t20261230_359674.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator>南方电网</dc:creator>
+      <description><![CDATA[公司党组传达学习贯彻习近平总书记近期重要讲话和重要指示精神]]></description>
+    </item>
     <item>
       <title>南方区域绿电消费核算体系建设取得关键性进展 首批绿电消费核算单在穗发布</title>
       <link>https://www.csg.cn/xwzx/2026/2026gsyw/202612/t20261229_359661.html</link>
@@ -57,14 +65,6 @@
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
       <dc:creator>南方电网</dc:creator>
       <description><![CDATA[钱朝阳到广东电网公司阳江供电局宣讲党的二十届五中全会精神并调研 以高质量党建引领企业高质量发展 更好支撑能源强国海洋强国建设]]></description>
-    </item>
-    <item>
-      <title>公司党组传达学习贯彻习近平总书记近期重要讲话重要指示和重要文章精神</title>
-      <link>https://www.csg.cn/xwzx/2026/2026gsyw/202612/t20261225_359649.html</link>
-      <guid isPermaLink="false">https://www.csg.cn/xwzx/2026/2026gsyw/202612/t20261225_359649.html</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
-      <dc:creator>南方电网</dc:creator>
-      <description><![CDATA[公司党组传达学习贯彻习近平总书记近期重要讲话重要指示和重要文章精神]]></description>
     </item>
     <item>
       <title>季明彬出席海南自由贸易港投资合作大会并致辞</title>
@@ -139,6 +139,14 @@
       <description><![CDATA[南方电网首台110千伏洁净空气电流互感器正式挂网运行]]></description>
     </item>
     <item>
+      <title>公司党组传达学习贯彻习近平总书记近期重要讲话重要指示和重要文章精神</title>
+      <link>https://www.csg.cn/xwzx/2026/2026gsyw/202612/t20261225_359649.html</link>
+      <guid isPermaLink="false">https://www.csg.cn/xwzx/2026/2026gsyw/202612/t20261225_359649.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator>南方电网</dc:creator>
+      <description><![CDATA[公司党组传达学习贯彻习近平总书记近期重要讲话重要指示和重要文章精神]]></description>
+    </item>
+    <item>
       <title>中国南方电网有限责任公司董事、党组副书记任职</title>
       <link>https://www.csg.cn/xwzx/2026/2026gsyw/202612/t20261225_359646.html</link>
       <guid isPermaLink="false">https://www.csg.cn/xwzx/2026/2026gsyw/202612/t20261225_359646.html</guid>
@@ -161,14 +169,6 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
       <dc:creator>南方电网</dc:creator>
       <description><![CDATA[把AI“织”进电网深处，《你好！南网科学家》走近梁凌宇]]></description>
-    </item>
-    <item>
-      <title>粤港澳大湾区首个变速抽蓄工程首批机组投产</title>
-      <link>https://mp.weixin.qq.com/s/1maYx7NWUlfvxqdwLdItNQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/1maYx7NWUlfvxqdwLdItNQ</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
-      <dc:creator>南方电网</dc:creator>
-      <description><![CDATA[粤港澳大湾区首个变速抽蓄工程首批机组投产]]></description>
     </item>
   </channel>
 </rss>

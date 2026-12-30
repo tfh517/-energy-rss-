@@ -5,11 +5,19 @@
     <link>https://www.csg.cn/xwzx/</link>
     <description>南方电网官网「一线传真」, 偏基层、工程现场与具体实践。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0800</lastBuildDate>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
     <generator>energy-rss</generator>
     <ttl>60</ttl>
     <atom:link href="https://tfh517.github.io/-energy-rss-/feeds/csg-yixian.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>电网携手物流网，累计新增电能替代电量超5亿千瓦时 梅州筑牢粤东重卡绿色补能走廊</title>
+      <link>https://www.csg.cn/xwzx/2026/2026yxcz/202612/t20261230_359669.html</link>
+      <guid isPermaLink="false">https://www.csg.cn/xwzx/2026/2026yxcz/202612/t20261230_359669.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator>南方电网</dc:creator>
+      <description><![CDATA[电网携手物流网，累计新增电能替代电量超5亿千瓦时 梅州筑牢粤东重卡绿色补能走廊]]></description>
+    </item>
     <item>
       <title>聚焦价值创造 南网传媒以深化财务转型支撑良好舆论氛围和品牌形象服务南方电网高质量发展</title>
       <link>https://www.csg.cn/xwzx/2026/2026yxcz/202612/t20261225_359643.html</link>
@@ -161,14 +169,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
       <dc:creator>南方电网</dc:creator>
       <description><![CDATA[南网超高压公司牵头编制的IEC首个新型电力系统火灾防控白皮书发布]]></description>
-    </item>
-    <item>
-      <title>六年领跑！贵州电网公司消费帮扶助力“黔货出山”</title>
-      <link>https://www.csg.cn/xwzx/2026/2026yxcz/202612/t20261215_359416.html</link>
-      <guid isPermaLink="false">https://www.csg.cn/xwzx/2026/2026yxcz/202612/t20261215_359416.html</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-      <dc:creator>南方电网</dc:creator>
-      <description><![CDATA[六年领跑！贵州电网公司消费帮扶助力“黔货出山”]]></description>
     </item>
   </channel>
 </rss>
