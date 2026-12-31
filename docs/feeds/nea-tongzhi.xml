@@ -5,11 +5,18 @@
     <link>https://www.nea.gov.cn/policy/tz.htm</link>
     <description>国家能源局「通知」栏目, 含行业标准制修订计划等文件。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:07:12 +0800</lastBuildDate>
-    <pubDate>Wed, 30 Dec 2026 11:07:12 +0800</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:12:10 +0800</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 10:12:10 +0800</pubDate>
     <generator>energy-rss</generator>
     <ttl>60</ttl>
     <atom:link href="https://tfh517.github.io/-energy-rss-/feeds/nea-tongzhi.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>国家能源局 国家矿山安全监察局关于印发《煤矿智能化建设指南（2026年）》的通知</title>
+      <link>http://www.nea.gov.cn/20261231/cda3e05a67194bb3b155c4559d5529cb/c.html</link>
+      <guid isPermaLink="false">http://www.nea.gov.cn/20261231/cda3e05a67194bb3b155c4559d5529cb/c.html</guid>
+      <pubDate>Thu, 31 Dec 2026 10:12:10 +0800</pubDate>
+      <description><![CDATA[国家能源局 国家矿山安全监察局关于印发《煤矿智能化建设指南（2026年）》的通知]]></description>
+    </item>
     <item>
       <title>国家能源局关于进一步推动抽水蓄能高质量发展的指导意见</title>
       <link>http://www.nea.gov.cn/20261230/3cb95a8f6bd54815ba6aaab81b5f8e42/c.html</link>
@@ -436,13 +443,6 @@
       <pubDate>Mon, 15 Dec 2025 00:00:00 +0800</pubDate>
       <dc:creator>李晏</dc:creator>
       <description><![CDATA[（三）做好光热发电与产业发展协同布局。]]></description>
-    </item>
-    <item>
-      <title>国家能源局关于印发《能源行业数据安全管理办法（试行）》的通知</title>
-      <link>http://www.nea.gov.cn/20251212/f8ee9d3f829641cb9cc4f1e9405e794a/c.html</link>
-      <guid isPermaLink="false">http://www.nea.gov.cn/20251212/f8ee9d3f829641cb9cc4f1e9405e794a/c.html</guid>
-      <pubDate>Fri, 12 Dec 2025 09:38:21 +0800</pubDate>
-      <description><![CDATA[国家能源局关于印发《能源行业数据安全管理办法（试行）》的通知]]></description>
     </item>
   </channel>
 </rss>
